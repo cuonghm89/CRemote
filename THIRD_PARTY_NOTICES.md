@@ -41,3 +41,7 @@ interoperability build. No Windows executable code is embedded.
 
 Updates on the Mac use [Sparkle](https://github.com/sparkle-project/Sparkle), under its MIT
 license, copied into the app’s `Licenses/Sparkle/` folder.
+
+The Windows app makes pictures for a phone's browser with
+[jpeg-encoder](https://github.com/vstroebel/jpeg-encoder), under its MIT license. This
+software is based in part on the work of the Independent JPEG Group.
